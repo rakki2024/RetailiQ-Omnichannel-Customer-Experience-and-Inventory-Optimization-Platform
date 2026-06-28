@@ -32,12 +32,6 @@ build/
 ### VS Code ###
 .vscode/
 
-# Spring Boot config files
-src/main/resources/application.properties
-src/main/resources/application.yml
-src/main/resources/application-*.properties
-src/main/resources/application-*.yml
-!src/main/resources/application-example.properties
 
 # Environment variables
 .env
